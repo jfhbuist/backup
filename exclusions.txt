@@ -1,8 +1,13 @@
 # List of things to exclude
 # Items without a leading / are matched everywhere
 # Items with a leading / are matched at a fixed location relative to the DESTINATION_PATH
-__MACOSX/
-__pycache__/
+*.~*
+*.lck
+*.lock
+*.swo
+*.swp
+*.trash.*/
+*~
 .coverage
 .devcontainer/
 .DS_Store
@@ -15,9 +20,10 @@ __pycache__/
 .Trash-*/
 .venv/
 .vim/
-*.swo
-*.swp
-*.trash.*/
+__MACOSX/
+__pycache__/
+~$*
+~*.tmp
 desktop.ini
 tmp/*
  
